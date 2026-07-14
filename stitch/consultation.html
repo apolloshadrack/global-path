@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book a Consultation | GlobalPath Consulting</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "on-primary-container": "#708ab5",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-variant": "#e5e2e1",
+                    "secondary-fixed": "#ffdea5",
+                    "outline-variant": "#c4c6cf",
+                    "inverse-on-surface": "#f3f0ef",
+                    "primary": "#000a1e",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#261900",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-background": "#1c1b1b",
+                    "inverse-surface": "#313030",
+                    "secondary-container": "#fed488",
+                    "surface-container-low": "#f6f3f2",
+                    "surface": "#fcf9f8",
+                    "surface-bright": "#fcf9f8",
+                    "primary-fixed": "#d6e3ff",
+                    "on-tertiary-fixed": "#191c1d",
+                    "background": "#fcf9f8",
+                    "primary-fixed-dim": "#aec7f6",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#44474e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e1e3e4",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1c1b1b",
+                    "inverse-primary": "#aec7f6",
+                    "tertiary-container": "#1f2223",
+                    "secondary-fixed-dim": "#e9c176",
+                    "tertiary": "#090b0c",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary": "#775a19",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-tertiary-container": "#87898a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "primary-container": "#002147",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f0eded",
+                    "outline": "#74777f",
+                    "surface-tint": "#465f88"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "caption": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-focus:focus {
+            outline: none;
+            border-bottom: 2px solid #002147;
+        }
+        .bg-glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-surface border-b border-outline-variant shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-semibold text-primary" href="#">GlobalPath Consulting</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Destinations</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">About Us</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-3 font-label-md text-label-md rounded-DEFAULT hover:bg-opacity-90 active:scale-95 transition-all duration-150">
+                Book a Consultation
+            </button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop py-20 lg:py-32">
+<!-- Hero Section -->
+<div class="mb-16 md:mb-24 max-w-3xl">
+<h1 class="font-headline-lg text-headline-lg mb-6 text-primary">Your Global Future Begins with a Conversation</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Our expert consultants are ready to guide you through the intricacies of international education. Secure your path to excellence today.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Booking Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-8 md:p-12 border border-outline-variant rounded-lg shadow-sm">
+<form class="space-y-8" id="consultationForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col space-y-2">
+<label class="font-label-md text-label-md text-on-surface" for="name">Full Name</label>
+<input class="border-0 border-b border-outline py-3 bg-transparent form-input-focus transition-all placeholder:text-on-surface-variant/40" id="name" name="name" placeholder="John Doe" required="" type="text"/>
+</div>
+<div class="flex flex-col space-y-2">
+<label class="font-label-md text-label-md text-on-surface" for="email">Email Address</label>
+<input class="border-0 border-b border-outline py-3 bg-transparent form-input-focus transition-all placeholder:text-on-surface-variant/40" id="email" name="email" placeholder="john@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col space-y-2">
+<label class="font-label-md text-label-md text-on-surface" for="destination">Target Destination</label>
+<select class="border-0 border-b border-outline py-3 bg-transparent form-input-focus transition-all" id="destination" name="destination" required="">
+<option disabled="" selected="" value="">Select a country</option>
+<option value="uk">United Kingdom</option>
+<option value="usa">United States</option>
+<option value="canada">Canada</option>
+<option value="australia">Australia</option>
+<option value="europe">Europe</option>
+</select>
+</div>
+<div class="flex flex-col space-y-2">
+<label class="font-label-md text-label-md text-on-surface" for="study_level">Preferred Level of Study</label>
+<select class="border-0 border-b border-outline py-3 bg-transparent form-input-focus transition-all" id="study_level" name="study_level" required="">
+<option disabled="" selected="" value="">Select level</option>
+<option value="undergrad">Undergraduate</option>
+<option value="postgrad">Postgraduate / Master's</option>
+<option value="phd">PhD / Research</option>
+<option value="foundation">Foundation Programs</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col space-y-2">
+<label class="font-label-md text-label-md text-on-surface" for="message">Tell us about your aspirations</label>
+<textarea class="border-0 border-b border-outline py-3 bg-transparent form-input-focus transition-all resize-none placeholder:text-on-surface-variant/40" id="message" name="message" placeholder="Briefly describe your academic background and goals..." rows="4"></textarea>
+</div>
+<div class="pt-4">
+<button class="w-full md:w-auto px-10 py-4 bg-secondary text-on-secondary font-label-md text-label-md rounded-DEFAULT hover:opacity-90 transition-all active:scale-95 flex items-center justify-center space-x-2" type="submit">
+<span>Schedule Consultation</span>
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Sidebar -->
+<aside class="lg:col-span-5 space-y-gutter">
+<!-- What to Expect Card -->
+<div class="bg-primary text-on-primary p-8 md:p-10 rounded-lg shadow-lg relative overflow-hidden">
+
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md mb-8">What to expect during your first meeting</h3>
+<ul class="space-y-6">
+<li class="flex items-start space-x-4">
+<div class="w-8 h-8 rounded-full border border-secondary flex items-center justify-center flex-shrink-0 text-secondary font-bold">1</div>
+<p class="font-body-md text-body-md opacity-90">A personalized assessment of your academic profile and career objectives.</p>
+</li>
+<li class="flex items-start space-x-4">
+<div class="w-8 h-8 rounded-full border border-secondary flex items-center justify-center flex-shrink-0 text-secondary font-bold">2</div>
+<p class="font-body-md text-body-md opacity-90">Deep-dive into potential university matches and specific course requirements.</p>
+</li>
+<li class="flex items-start space-x-4">
+<div class="w-8 h-8 rounded-full border border-secondary flex items-center justify-center flex-shrink-0 text-secondary font-bold">3</div>
+<p class="font-body-md text-body-md opacity-90">Clarification on visa processes, scholarship opportunities, and application timelines.</p>
+</li>
+</ul>
+</div>
+</div>
+<!-- Contact Info Card -->
+<div class="bg-surface-container-high p-8 md:p-10 border border-outline-variant rounded-lg">
+<h3 class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant mb-6">Our Global Offices</h3>
+<div class="space-y-8">
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-2">London HQ</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">24 Savile Row, Mayfair, London W1S 3PR</p>
+<p class="font-label-md text-label-md text-secondary mt-1">+44 (0) 20 7946 0123</p>
+</div>
+<div class="h-[1px] bg-outline-variant"></div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-2">Singapore Office</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">8 Marina View, Asia Square Tower 1, 018960</p>
+<p class="font-label-md text-label-md text-secondary mt-1">+65 6789 0123</p>
+</div>
+</div>
+<div class="mt-10 p-6 bg-surface-container-lowest border border-outline-variant/50 rounded-lg flex items-center space-x-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">24/7 Priority Support</p>
+<p class="font-caption text-caption text-on-surface-variant">For enrolled platinum students</p>
+</div>
+</div>
+</div>
+<!-- Trust Signal -->
+<div class="p-4 flex items-center justify-center space-x-4 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="h-8 object-contain" data-alt="Official logo of a prestigious Ivy League University in a minimalist black and white style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDREEirm7oynGOW5iRV7ypzazb7QAUUB9qvzzsPMuNjuF5KWC5sFEcxsofeT-BkmaQIXZnikulBreAO7B-t7IBVrXr9RK7_THM-bcri31wBKIqjbMsNctSPF2wvXMvhoWoJS7RxbgLFlZvF0ZvHtfvOxJV_SV62YYFsnreHno1fn3_fxbItfYh8Eac6RUL6aiIDTzxyc_g2rC5YXXdzNe1xAdA2FXFeJO-TE_9c7uN1C33Mftg34B61bBqM5Bw-E9rhijVcwtSqKJg"/>
+<img class="h-8 object-contain" data-alt="Official logo of a historic Russell Group University in a minimalist black and white style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfHGEiC2WAsSORJpt5wNZ2hqvMZytC6almb7yf46Zw6rPMJBCISBXprSa-_67Zldo4v93GDQrWcaRwd07qk3oKE-ftwIbSqq28nsbRl-NtmuhjaXiYXAscDINyeHyPt4K71X2ea8xop1yrETzpaSuifZb6UDlUmtNp1dSdN87zDm1VNOZp-0ySA5rPtWbNs43ygfDwXyGyWP_wfUsPOEenBT0UnUE3YNI8eSZ-Q8tLUFAPeTIX6BTPhFYA29BrncidZEQRKsilrMo"/>
+<img class="h-8 object-contain" data-alt="Official logo of a leading Australian Group of Eight University in a minimalist black and white style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhY75jzCqBrBBRaQFyFBs8eXS5qI70oCYBAI9b-P9CDNHAoy_xh1lC_YT49lcvb6ubpbnqyqJ_5q3VHCHdtxzPqGLIRuV_cUPwE-RnIwXOwj1LAhZBs1YNHE6mof0ADyx2MXDESG16GaFWwRZ4tHx52Q92wJZwsSXIhqcwlZjfzDx8cWSGReU_LEN9bD2Sg7J97TUwrlsQFPwb2IiVEFMOO9QxLhjXxOSX-H8c6DbFUlKsRsBQXbKXOLJE1sBi_b4z46oGwNQjIr0"/>
+</div>
+</aside>
+</div>
+</main>
+<!-- Partners / Credibility Section -->
+<section class="bg-surface-container py-20">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center">
+<p class="font-label-md text-label-md text-on-surface-variant mb-12">RECOGNIZED BY GLOBAL ACCREDITATION BODIES</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter opacity-60">
+<div class="flex items-center justify-center p-8 bg-surface-container-low border border-outline-variant rounded-lg">
+<span class="font-bold text-lg">ICEF AGENT</span>
+</div>
+<div class="flex items-center justify-center p-8 bg-surface-container-low border border-outline-variant rounded-lg">
+<span class="font-bold text-lg">BRITISH COUNCIL</span>
+</div>
+<div class="flex items-center justify-center p-8 bg-surface-container-low border border-outline-variant rounded-lg">
+<span class="font-bold text-lg">PIER CERTIFIED</span>
+</div>
+<div class="flex items-center justify-center p-8 bg-surface-container-low border border-outline-variant rounded-lg">
+<span class="font-bold text-lg">AIRC MEMBER</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container dark:bg-tertiary-container mt-20 border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-2">
+<a class="font-headline-md text-headline-md font-bold text-primary mb-6 block" href="#">GlobalPath Consulting</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">© 2024 GlobalPath Consulting. Empowering international education journeys through professional advisory and strategic campus placement services.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="font-label-md text-label-md font-bold text-primary">Information</h5>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary underline transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary underline transition-colors" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary underline transition-colors" href="#">Contact Support</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="font-label-md text-label-md font-bold text-primary">Quick Links</h5>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary underline transition-colors" href="#">University Partners</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary underline transition-colors" href="#">Student Visas</a>
+</div>
+</div>
+</footer>
+<script>
+        // Form Submission Micro-interaction
+        document.getElementById('consultationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const originalContent = btn.innerHTML;
+            
+            btn.disabled = true;
+            btn.innerHTML = `<span class="material-symbols-outlined animate-spin">sync</span><span>Processing...</span>`;
+            
+            setTimeout(() => {
+                btn.innerHTML = `<span class="material-symbols-outlined">check_circle</span><span>Request Sent Successfully</span>`;
+                btn.classList.replace('bg-secondary', 'bg-green-600');
+                
+                setTimeout(() => {
+                    btn.disabled = false;
+                    btn.innerHTML = originalContent;
+                    btn.classList.replace('bg-green-600', 'bg-secondary');
+                    this.reset();
+                }, 3000);
+            }, 1500);
+        });
+
+        // Simple Scroll Effect for Header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('py-2', 'shadow-md');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('py-2', 'shadow-md');
+                header.classList.add('h-20');
+            }
+        });
+    </script>
+</body></html>

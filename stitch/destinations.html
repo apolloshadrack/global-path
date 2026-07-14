@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study Destinations | GlobalPath Consulting</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .destination-card:hover .destination-image {
+            transform: scale(1.05);
+        }
+        .glass-header {
+            backdrop-filter: blur(8px);
+            background: rgba(252, 249, 248, 0.8);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "on-primary-container": "#708ab5",
+                      "surface-container-highest": "#e5e2e1",
+                      "surface-variant": "#e5e2e1",
+                      "secondary-fixed": "#ffdea5",
+                      "outline-variant": "#c4c6cf",
+                      "inverse-on-surface": "#f3f0ef",
+                      "primary": "#000a1e",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed": "#261900",
+                      "on-tertiary-fixed-variant": "#454748",
+                      "on-background": "#1c1b1b",
+                      "inverse-surface": "#313030",
+                      "secondary-container": "#fed488",
+                      "surface-container-low": "#f6f3f2",
+                      "surface": "#fcf9f8",
+                      "surface-bright": "#fcf9f8",
+                      "primary-fixed": "#d6e3ff",
+                      "on-tertiary-fixed": "#191c1d",
+                      "background": "#fcf9f8",
+                      "primary-fixed-dim": "#aec7f6",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#44474e",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-container": "#785a1a",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#e1e3e4",
+                      "on-error": "#ffffff",
+                      "on-surface": "#1c1b1b",
+                      "inverse-primary": "#aec7f6",
+                      "tertiary-container": "#1f2223",
+                      "secondary-fixed-dim": "#e9c176",
+                      "tertiary": "#090b0c",
+                      "on-primary-fixed": "#001b3d",
+                      "secondary": "#775a19",
+                      "on-primary-fixed-variant": "#2d476f",
+                      "on-tertiary-container": "#87898a",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#c5c7c8",
+                      "primary-container": "#002147",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#dcd9d9",
+                      "surface-container-high": "#eae7e7",
+                      "on-primary": "#ffffff",
+                      "surface-container": "#f0eded",
+                      "outline": "#74777f",
+                      "surface-tint": "#465f88"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "margin-desktop": "40px",
+                      "unit": "8px",
+                      "margin-mobile": "16px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Playfair Display"],
+                      "headline-lg-mobile": ["Playfair Display"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "caption": ["Inter"],
+                      "display-lg": ["Playfair Display"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Playfair Display"]
+              },
+              "fontSize": {
+                      "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- Top Navigation Bar -->
+<header class="w-full top-0 sticky z-50 glass-header border-b border-outline-variant">
+<nav class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-semibold text-primary">GlobalPath Consulting</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Services</a>
+<a class="text-primary border-b-2 border-secondary font-semibold pb-1 font-body-md text-body-md" href="#">Destinations</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">About Us</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-[4px] font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+                Book a Consultation
+            </button>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-desktop">
+<!-- Hero Section & Filters -->
+<section class="py-16 md:py-24 text-center">
+<h1 class="font-display-lg text-display-lg mb-6 text-primary">Where will your ambition take you?</h1>
+<p class="max-w-2xl mx-auto font-body-lg text-body-lg text-on-surface-variant mb-12">
+                Explore world-class academic institutions and vibrant cultures. We help you navigate the journey to the world's most prestigious study destinations.
+            </p>
+<!-- Search & Filter Bar -->
+<div class="bg-surface-container rounded-lg p-4 md:p-6 shadow-sm flex flex-col md:flex-row items-center gap-4 max-w-4xl mx-auto">
+<div class="relative w-full md:flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface border border-outline-variant rounded-[4px] focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent font-body-md" placeholder="Search country or city..." type="text"/>
+</div>
+<div class="w-full md:w-48">
+<select class="w-full px-4 py-3 bg-surface border border-outline-variant rounded-[4px] focus:outline-none focus:ring-2 focus:ring-primary font-body-md appearance-none">
+<option>All Course Types</option>
+<option>Undergraduate</option>
+<option>Postgraduate</option>
+<option>Research / PhD</option>
+<option>Language Studies</option>
+</select>
+</div>
+<button class="w-full md:w-auto bg-secondary text-on-secondary px-8 py-3 rounded-[4px] font-label-md text-label-md hover:bg-opacity-90 transition-all">
+                    Find Programs
+                </button>
+</div>
+</section>
+<!-- Destination Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 pb-24">
+<!-- United Kingdom -->
+<div class="destination-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent z-10"></div>
+<img class="destination-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A majestic low-angle shot of the Elizabeth Tower and Big Ben in London during a clear, crisp golden hour. The architecture is detailed and historic, reflecting a prestigious academic heritage. The lighting is warm and inspiring, consistent with a high-end corporate travel and education brand using a palette of academic blues and aspiring golds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRZpa-96X2NrXiRQZBcjcoeR2utKXrt9QEnYhOqVSDLNLTMappvJrdCjLDlYXBkajANpeJ6Rw7eeBOYPkea7hmyt4Z3zg6OmoS5SQesrWIsT2mGCbh9TtoDVHd6QEkKDfP03Stz7mqIqe3NhnaOz0Dd92mcQJMazEoH6GMT2Zp7WvTPIxrodOok3ZnpsQRwUNTefdn_Dwugx4vNYL0NFo7wd7Uov7w_7-IvAmMjDQU3rWh0nBmNqbjBSBZddAAORWJhYArFBY8lG8"/>
+<div class="absolute bottom-4 left-6 z-20">
+<span class="bg-secondary text-on-secondary text-[10px] uppercase tracking-widest font-bold px-2 py-1 rounded-sm">Featured</span>
+<h3 class="font-headline-md text-headline-md text-white mt-2">United Kingdom</h3>
+</div>
+</div>
+<div class="p-8">
+<ul class="space-y-3 mb-8">
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">verified</span>
+                            Post-study work visa (Graduate Route)
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">school</span>
+                            Home to 4 of the world's top 10 universities
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">timer</span>
+                            Shorter degree durations (3-year UG)
+                        </li>
+</ul>
+<a class="inline-flex items-center font-label-md text-label-md text-primary group-hover:text-secondary transition-colors uppercase tracking-wider" href="#">
+                        Learn More 
+                        <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- USA -->
+<div class="destination-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent z-10"></div>
+<img class="destination-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="The iconic Manhattan skyline seen from Central Park during autumn, with vibrant orange trees in the foreground and towering skyscrapers in the background. The atmosphere is ambitious and energetic, representing global mobility and world-class education. The lighting is bright and professional, adhering to a minimalist corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD350zM_S1oOKBySqwE6dZcOBG302fZmF1xsKFlAwRm8GGGPVjXNAjV6A5_ScsYBG_oy0crSoet1CB41sPR47-4ru4LYop_QRJkmexgHM3cfcM-ki7faVFWFgM8NHZjeo1TV-des06mLfHFyX01jDd51CV4Rw8IVwrJLAJrgEf04OflU03U9RnTnrln7XLN2tJzfNowNXxegODGzIKvGWIAoso19mfhHspDFy9kT54PCV5icYCtsOErSzrtfT_7EU0QTnsWRd2HpV0"/>
+<div class="absolute bottom-4 left-6 z-20">
+<h3 class="font-headline-md text-headline-md text-white">United States</h3>
+</div>
+</div>
+<div class="p-8">
+<ul class="space-y-3 mb-8">
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">public</span>
+                            Unrivaled global networking opportunities
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">biotech</span>
+                            Leading research and innovation hubs
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">payments</span>
+                            Extensive scholarship opportunities
+                        </li>
+</ul>
+<a class="inline-flex items-center font-label-md text-label-md text-primary group-hover:text-secondary transition-colors uppercase tracking-wider" href="#">
+                        Learn More 
+                        <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Canada -->
+<div class="destination-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent z-10"></div>
+<img class="destination-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A serene landscape of the Canadian Rockies with a crystal clear turquoise lake reflecting snow-capped peaks. The scene is calm, safe, and inspiring, conveying a high quality of life for international students. The image uses soft, natural lighting and a cool color palette with high-contrast sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLpf_kleZN-O3-L7W6FhTon7cNqLVA3MJwjpkkK35c6QZ3Xz2CuB1f5C4YUYP2gO0cLJEBAZExb5wRWAqOF_cfWgyBA3B1kjIXi6p3lUq62vRPIx9spsuN82n1aj48xyS92SwRqRH7zqc8aHhKrQ8VcXqNqEL7A1rpEUHz6oPz4WxSGF9OMeT3URh04YNkSwKtFNli5ENqamr0zdoEeqGYoZehTnJ-MZrMMbWdyfpnuli8xwoGiKaPPDJi7VAMEBK97mLt-9P-iEg"/>
+<div class="absolute bottom-4 left-6 z-20">
+<h3 class="font-headline-md text-headline-md text-white">Canada</h3>
+</div>
+</div>
+<div class="p-8">
+<ul class="space-y-3 mb-8">
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">card_membership</span>
+                            Post-Graduation Work Permit (PGWP)
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">diversity_3</span>
+                            Highly inclusive and multicultural society
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">account_balance</span>
+                            Pathway to Permanent Residency
+                        </li>
+</ul>
+<a class="inline-flex items-center font-label-md text-label-md text-primary group-hover:text-secondary transition-colors uppercase tracking-wider" href="#">
+                        Learn More 
+                        <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Australia -->
+<div class="destination-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent z-10"></div>
+<img class="destination-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="The Sydney Opera House at twilight, illuminated against the deep blue water of the harbor. The mood is sophisticated and prestigious, representing elite education in a vibrant global setting. High-quality photography with deep shadows and warm highlights on the building's architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_VrKsv6mBcTlfGV3I1YW3LBjRWZD3f3ZDa0jz1-dJBnKjNEN4z6SpdfgLu_17abEcwHmThvFVqcDCKvNDyKBdKiIaOx-uoLLtTDGatljAht65lYt9YRdDLdefbAxytLLgRd0bQ3oFfQL2z-IIyksrazHURqHM9dATCN9cQixGurahUoxIWUo5D5GO05LpZR5BGbdgbueLlOSTUD-MB2jjVAuGVPclFGP1uhB5ruUP3dIoXQvlO6AI8d7F_nUuTW7kd_j4YZnO-3c"/>
+<div class="absolute bottom-4 left-6 z-20">
+<h3 class="font-headline-md text-headline-md text-white">Australia</h3>
+</div>
+</div>
+<div class="p-8">
+<ul class="space-y-3 mb-8">
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">wb_sunny</span>
+                            Superior quality of life and climate
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">work</span>
+                            Strong economy and part-time work rights
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">award_star</span>
+                            World-recognized qualification framework
+                        </li>
+</ul>
+<a class="inline-flex items-center font-label-md text-label-md text-primary group-hover:text-secondary transition-colors uppercase tracking-wider" href="#">
+                        Learn More 
+                        <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Germany -->
+<div class="destination-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent z-10"></div>
+<img class="destination-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A modern view of the Brandenburg Gate in Berlin, surrounded by contemporary urban architecture and green spaces. The image represents engineering excellence and technological leadership. Crisp, bright daylight with a focus on precision and order, reflecting the German academic standard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7Vo7x0zpF95kqCn0txNIci55af9hGGqQskhqnk7UkQZ0R-klORSPF4zOVu0SIom0gEk5fGgv3BGLvp-RBiKQVEnB3WrwsNwi170D6MAp5PIQaI-Ucl3PJgQQ8Ot6wjOqvvMv1zha4Tw6MYUuAkNexT0ipW2FW9-SeIDVDd-7bc0m7wyQNenxkIQdFrF7qkwgX3esJh0rnssZvXrDnqNb4HGpBl5PjuKZidjKxNy2B-jdKN1FXu0hbqs-0UIldC-4X4ptKxZCKQLI"/>
+<div class="absolute bottom-4 left-6 z-20">
+<h3 class="font-headline-md text-headline-md text-white">Germany</h3>
+</div>
+</div>
+<div class="p-8">
+<ul class="space-y-3 mb-8">
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">savings</span>
+                            Low or no tuition fees at public universities
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">engineering</span>
+                            Global leader in Engineering and Tech
+                        </li>
+<li class="flex items-center text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-secondary mr-3 text-[20px]">explore</span>
+                            Unrestricted travel within the Schengen area
+                        </li>
+</ul>
+<a class="inline-flex items-center font-label-md text-label-md text-primary group-hover:text-secondary transition-colors uppercase tracking-wider" href="#">
+                        Learn More 
+                        <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- CTA Card -->
+<div class="bg-primary text-on-primary rounded-xl p-8 flex flex-col justify-center items-center text-center shadow-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[120px]">language</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4 relative z-10">Other Destinations?</h3>
+<p class="font-body-md text-body-md text-primary-fixed-dim mb-8 relative z-10">
+                    We also assist with applications to Ireland, New Zealand, Singapore, and various European nations.
+                </p>
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-[4px] font-label-md text-label-md hover:bg-opacity-90 transition-all relative z-10">
+                    Contact an Advisor
+                </button>
+</div>
+</section>
+<!-- Newsletter / Secondary CTA -->
+<section class="py-20 border-t border-outline-variant">
+<div class="bg-secondary-container rounded-2xl p-10 md:p-16 flex flex-col md:flex-row items-center justify-between gap-10">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-secondary-container mb-4">Stay updated on visa policies</h2>
+<p class="font-body-lg text-body-lg text-on-secondary-container opacity-80">
+                        Get monthly insights on international student regulations, scholarship deadlines, and admission cycles.
+                    </p>
+</div>
+<div class="w-full md:w-auto flex flex-col sm:flex-row gap-3">
+<input class="px-6 py-4 bg-surface rounded-[4px] border-none focus:ring-2 focus:ring-primary min-w-[300px]" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-[4px] font-label-md text-label-md hover:bg-opacity-90 transition-all">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative mt-20 bg-surface-container border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-primary mb-6">GlobalPath</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Empowering international education journeys since 2012. Our mission is to provide transparent and secure pathways for global students.
+                </p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors underline font-body-md" href="#">University Partners</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors underline font-body-md" href="#">Student Visas</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors underline font-body-md" href="#">Success Stories</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase tracking-wider">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors underline font-body-md" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors underline font-body-md" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors underline font-body-md" href="#">Contact Support</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-6 uppercase tracking-wider">Social</h4>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary border border-outline-variant hover:border-secondary hover:text-secondary transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary border border-outline-variant hover:border-secondary hover:text-secondary transition-all" href="#">
+<span class="material-symbols-outlined">video_library</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary border border-outline-variant hover:border-secondary hover:text-secondary transition-all" href="#">
+<span class="material-symbols-outlined">groups</span>
+</a>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant py-8 px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center text-on-surface-variant font-caption text-caption">
+<span>© 2024 GlobalPath Consulting. Empowering international education journeys.</span>
+<span class="mt-4 md:mt-0">Headquarters: London, UK</span>
+</div>
+</footer>
+<script>
+        // Simple search filtering simulation
+        const searchInput = document.querySelector('input[type="text"]');
+        const cards = document.querySelectorAll('.destination-card');
+
+        searchInput.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            cards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                if (title.includes(term)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Add a micro-interaction for button hover
+        const primaryBtns = document.querySelectorAll('button');
+        primaryBtns.forEach(btn => {
+            btn.addEventListener('mouseenter', () => {
+                btn.style.boxShadow = '0 8px 15px -3px rgba(0, 0, 0, 0.1)';
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body></html>

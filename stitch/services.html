@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Services | GlobalPath Consulting</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        .academic-gradient {
+            background: linear-gradient(135deg, #000a1e 0%, #002147 100%);
+        }
+        .step-line::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            width: 100%;
+            border-top: 2px dashed #c4c6cf;
+            z-index: 0;
+        }
+        @media (max-width: 768px) {
+            .step-line::after { display: none; }
+        }
+    </style>
+<!-- Tailwind Config Execution -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "on-primary-container": "#708ab5",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-variant": "#e5e2e1",
+                    "secondary-fixed": "#ffdea5",
+                    "outline-variant": "#c4c6cf",
+                    "inverse-on-surface": "#f3f0ef",
+                    "primary": "#000a1e",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#261900",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-background": "#1c1b1b",
+                    "inverse-surface": "#313030",
+                    "secondary-container": "#fed488",
+                    "surface-container-low": "#f6f3f2",
+                    "surface": "#fcf9f8",
+                    "surface-bright": "#fcf9f8",
+                    "primary-fixed": "#d6e3ff",
+                    "on-tertiary-fixed": "#191c1d",
+                    "background": "#fcf9f8",
+                    "primary-fixed-dim": "#aec7f6",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#44474e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e1e3e4",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1c1b1b",
+                    "inverse-primary": "#aec7f6",
+                    "tertiary-container": "#1f2223",
+                    "secondary-fixed-dim": "#e9c176",
+                    "tertiary": "#090b0c",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary": "#775a19",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-tertiary-container": "#87898a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "primary-container": "#002147",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f0eded",
+                    "outline": "#74777f",
+                    "surface-tint": "#465f88"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "caption": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar Navigation Shell -->
+<header class="w-full top-0 sticky z-50 bg-surface shadow-sm border-b border-outline-variant">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-semibold text-primary">GlobalPath Consulting</span>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Home</a>
+<a class="text-primary border-b-2 border-secondary font-semibold pb-1 font-label-md text-label-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Destinations</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">About Us</a>
+</nav>
+<div class="flex items-center">
+<button class="bg-primary text-on-primary px-6 py-3 rounded-[4px] font-label-md text-label-md active:scale-95 transition-transform duration-150 shadow-sm hover:bg-opacity-90">
+                    Book a Consultation
+                </button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative py-24 md:py-32 overflow-hidden bg-primary-container">
+
+<div class="relative z-10 max-w-container-max mx-auto px-margin-desktop text-center">
+<span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-secondary text-on-secondary font-label-md text-[12px] uppercase tracking-widest">Global Mobility Specialists</span>
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-on-primary mb-6 max-w-4xl mx-auto">
+                    Architecting Your Academic <span class="text-secondary-fixed-dim">Legacy</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-2xl mx-auto mb-10">
+                    From initial counseling to your first day on campus, we provide elite, end-to-end support for the world's most ambitious students.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-8 py-4 rounded-[4px] font-label-md text-label-md font-bold uppercase transition-all hover:bg-secondary">View Service Tiers</button>
+<button class="border border-outline-variant text-on-primary px-8 py-4 rounded-[4px] font-label-md text-label-md font-bold uppercase hover:bg-white/10 transition-all">Success Stories</button>
+</div>
+</div>
+</section>
+<!-- Core Services Bento Grid -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-16 text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Precision-Engineered Services</h2>
+<div class="w-20 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Service 1: Academic Counseling -->
+<div class="md:col-span-8 group service-card relative bg-surface border border-outline-variant p-10 rounded-lg overflow-hidden flex flex-col justify-between transition-all hover:shadow-xl hover:border-secondary">
+<div class="relative z-10">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined service-icon text-5xl text-secondary transition-transform duration-500">psychology</span>
+<h3 class="font-headline-md text-headline-md text-primary">Personalized Academic Counseling</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mb-8 leading-relaxed">
+                            Our experts analyze your academic history, personality traits, and long-term career aspirations to construct a bespoke roadmap. We don't just find schools; we align your educational trajectory with global market demands.
+                        </p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Psychometric Career Assessment
+                            </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Long-term Professional Pathing
+                            </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Gap Year Strategy &amp; Portfolio Building
+                            </li>
+</ul>
+</div>
+<div class="relative z-10">
+<button class="flex items-center gap-2 text-primary font-bold uppercase text-label-md group-hover:gap-4 transition-all">
+                            Explore Counseling <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Subtle background visual -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-[0.03] pointer-events-none">
+<img class="w-full h-full object-cover grayscale" data-alt="A clean, minimalist high-key photo of a structured architectural floor plan on an oak desk, symbolizing planning and structure. The lighting is bright and modern, using academic blues and whites for a professional corporate feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeCRj8KR8dNzRLbrYL4OjJhDj-0fZbM8nFaLwZ7qTUocTrPQF3jNHPxJl-8efx5-Q-f5lUVAkbsYzJ8q0gbcoRyl9od7EIs8gnHr5NlUHDZbW1BW_VqLPFMXTGQu3WPnlRUDF1wPyLDE1kiEajv1S6JBqfDfNxZGL6zEV2sZmr-mDr3U_Fquvl7RN6OCYtJFMjTqK58-3RBqZfXVV5sD0OlA_Bbv7zlqlyT1hDk9hMm9JFEZjXsOweCw2KTYQ2WszCpEy-Gd38BFc"/>
+</div>
+</div>
+<!-- Service 2: University Selection -->
+<div class="md:col-span-4 group service-card bg-surface border border-outline-variant p-10 rounded-lg transition-all hover:shadow-xl hover:border-secondary flex flex-col">
+<span class="material-symbols-outlined service-icon text-5xl text-secondary mb-6 transition-transform duration-500">account_balance</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 leading-tight">University Selection &amp; Admissions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                        Access our proprietary database of 1,500+ global partner institutions across the UK, USA, Canada, and Australia. We handle the intricacies of applications, SOPs, and LORs.
+                    </p>
+<button class="bg-primary text-on-primary w-full py-4 rounded-[4px] font-label-md text-label-md hover:bg-secondary transition-colors">Find Your University</button>
+</div>
+<!-- Service 3: Visa Assistance -->
+<div class="md:col-span-4 group service-card bg-surface border border-outline-variant p-10 rounded-lg transition-all hover:shadow-xl hover:border-secondary">
+<span class="material-symbols-outlined service-icon text-5xl text-secondary mb-6 transition-transform duration-500">verified_user</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 leading-tight">Visa &amp; Documentation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Navigating bureaucracy requires surgical precision. We maintain a 98% visa success rate through rigorous document auditing and mock interview sessions.
+                    </p>
+<div class="pt-6 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-md text-[12px] text-on-surface-variant uppercase">Success Rate</span>
+<span class="font-headline-md text-secondary">98%</span>
+</div>
+</div>
+<!-- Service 4: Test Prep -->
+<div class="md:col-span-8 group service-card relative bg-on-primary-container text-on-primary p-10 rounded-lg overflow-hidden flex flex-col md:flex-row gap-10 transition-all hover:shadow-xl">
+<div class="flex-1 relative z-10">
+<span class="material-symbols-outlined service-icon text-5xl text-secondary-fixed mb-6 transition-transform duration-500">menu_book</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-white">Elite Test Preparation</h3>
+<p class="font-body-md text-body-md text-on-primary-fixed mb-8 opacity-90">
+                            Customized IELTS, TOEFL, and GRE coaching modules designed by certified instructors. We focus on high-yield strategies and real-world simulation to ensure you hit your target scores.
+                        </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-white/5 border border-white/10 rounded">
+<span class="block font-headline-md text-secondary-fixed">8.5+</span>
+<span class="font-label-md text-[11px] uppercase tracking-widest text-on-primary-fixed">Target IELTS</span>
+</div>
+<div class="p-4 bg-white/5 border border-white/10 rounded">
+<span class="block font-headline-md text-secondary-fixed">110+</span>
+<span class="font-label-md text-[11px] uppercase tracking-widest text-on-primary-fixed">Target TOEFL</span>
+</div>
+</div>
+</div>
+<div class="flex-1 h-64 md:h-auto rounded overflow-hidden relative border border-white/20">
+<img class="w-full h-full object-cover" data-alt="A focused student in a modern, light-filled university library environment using a high-end laptop. The scene is professional, utilizing a shallow depth of field and soft natural lighting to create a studious yet aspiring atmosphere. Academic blue and subtle gold accents are visible in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhlRydLhNF33Y91umnpfs-RHsXFWMfy_O-iuu9_lm8aDxFADNQ3CJjay1wdaB2YT-0UswRPRuBODKVGtx-FJfhYvCTt8M6Ouq2ddRTi-USxHURbosRg6ATxuXlRna-35CxMn4lHX_dLlVSxt1ZeTuhc-yD2U2I2tjZ69afPR61iKmtaSjvF235cfhHFwOQbJQ31xCCJMXNF4CJLNd40ZFfZmd3WTo-O5u8Pg4vuZuFE7kt5ajuLeI6a6SCIj0RYkpUZvqcAW41ElI"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Timeline -->
+<section class="py-24 bg-surface-container-low border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The GlobalPath Journey</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Our systematic 5-step framework ensures that no detail is overlooked in your international transition.
+                        </p>
+</div>
+<div class="hidden md:block">
+<span class="font-label-md text-label-md text-secondary font-bold uppercase">Estimated Timeline: 6-12 Months</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-12 relative">
+<!-- Step 1 -->
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-on-primary mb-6 step-line relative">
+<span class="font-headline-md text-2xl">01</span>
+</div>
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase">Consultation</h4>
+<p class="font-caption text-caption text-on-surface-variant">Initial deep-dive into your academic profile and goals.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-on-primary mb-6 step-line relative">
+<span class="font-headline-md text-2xl">02</span>
+</div>
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase">Shortlisting</h4>
+<p class="font-caption text-caption text-on-surface-variant">Selection of high-probability target universities.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-on-primary mb-6 step-line relative">
+<span class="font-headline-md text-2xl">03</span>
+</div>
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase">Admissions</h4>
+<p class="font-caption text-caption text-on-surface-variant">SOP drafting and submission management.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-primary flex items-center justify-center text-on-primary mb-6 step-line relative">
+<span class="font-headline-md text-2xl">04</span>
+</div>
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase">Financials</h4>
+<p class="font-caption text-caption text-on-surface-variant">Scholarship applications and loan facilitation.</p>
+</div>
+<!-- Step 5 -->
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-secondary flex items-center justify-center text-on-secondary mb-6 relative">
+<span class="material-symbols-outlined text-3xl">flight_takeoff</span>
+</div>
+<h4 class="font-label-md text-label-md text-primary mb-2 uppercase">Pre-Departure</h4>
+<p class="font-caption text-caption text-on-surface-variant">Visa approval, housing, and cultural briefing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust / Partners Section -->
+<section class="py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<span class="font-label-md text-[12px] uppercase text-on-surface-variant tracking-widest">Accredited Partner Institutions</span>
+</div>
+<div class="flex flex-wrap justify-center gap-12 md:gap-20 opacity-60">
+<!-- Grayscale logos that would transition on hover -->
+<div class="h-12 w-32 bg-on-surface/10 rounded flex items-center justify-center font-bold text-on-surface/40 hover:bg-secondary/10 hover:text-secondary transition-all cursor-pointer">UNIVERSITY A</div>
+<div class="h-12 w-32 bg-on-surface/10 rounded flex items-center justify-center font-bold text-on-surface/40 hover:bg-secondary/10 hover:text-secondary transition-all cursor-pointer">INSTITUTE B</div>
+<div class="h-12 w-32 bg-on-surface/10 rounded flex items-center justify-center font-bold text-on-surface/40 hover:bg-secondary/10 hover:text-secondary transition-all cursor-pointer">COLLEGE C</div>
+<div class="h-12 w-32 bg-on-surface/10 rounded flex items-center justify-center font-bold text-on-surface/40 hover:bg-secondary/10 hover:text-secondary transition-all cursor-pointer">ACADEMY D</div>
+<div class="h-12 w-32 bg-on-surface/10 rounded flex items-center justify-center font-bold text-on-surface/40 hover:bg-secondary/10 hover:text-secondary transition-all cursor-pointer">UNI GLOBAL</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-margin-desktop bg-surface">
+<div class="max-w-4xl mx-auto text-center border-t border-outline-variant pt-24">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Ready to Define Your Future?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+                    Join over 2,000 students who successfully navigated the complexities of international education with our expert guidance.
+                </p>
+<div class="bg-surface-container p-8 md:p-12 rounded-lg text-left shadow-sm">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Full Name</label>
+<input class="w-full bg-white border border-outline px-4 py-3 rounded-[4px] focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Enter your name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Preferred Destination</label>
+<select class="w-full bg-white border border-outline px-4 py-3 rounded-[4px] focus:ring-2 focus:ring-primary outline-none transition-all">
+<option>United Kingdom</option>
+<option>USA</option>
+<option>Canada</option>
+<option>Australia</option>
+<option>Europe</option>
+</select>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Email Address</label>
+<input class="w-full bg-white border border-outline px-4 py-3 rounded-[4px] focus:ring-2 focus:ring-primary outline-none transition-all" placeholder="email@example.com" type="email"/>
+</div>
+<div class="md:col-span-2 pt-4">
+<button class="w-full bg-primary text-on-primary py-4 rounded-[4px] font-headline-md text-xl hover:bg-secondary transition-colors duration-300">Start My Journey</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full relative mt-20 bg-surface-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<span class="font-headline-md text-headline-md font-bold text-primary mb-6 block">GlobalPath</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Empowering international education journeys through professional excellence and strategic counseling.
+                </p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase mb-6">Services</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">Academic Counseling</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">University Admissions</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">Visa Assistance</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">Test Preparation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase mb-6">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">Student Visas</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">University Partners</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">Contact Support</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary underline transition-colors font-body-md" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold uppercase mb-6">Newsletter</h4>
+<p class="font-caption text-caption text-on-surface-variant mb-4">Get the latest international study updates.</p>
+<div class="flex">
+<input class="w-full bg-white border border-outline px-3 py-2 rounded-l-[4px] text-sm focus:outline-none" placeholder="Email" type="email"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-r-[4px] hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high py-8 border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-caption text-caption text-on-surface-variant">© 2024 GlobalPath Consulting. Empowering international education journeys.</span>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">face_nod</span></a>
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">language</span></a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for smooth reveal on scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                observer.observe(card);
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GlobalPath Consulting | Your Global Education Journey</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "on-primary-container": "#708ab5",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-variant": "#e5e2e1",
+                    "secondary-fixed": "#ffdea5",
+                    "outline-variant": "#c4c6cf",
+                    "inverse-on-surface": "#f3f0ef",
+                    "primary": "#000a1e",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#261900",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-background": "#1c1b1b",
+                    "inverse-surface": "#313030",
+                    "secondary-container": "#fed488",
+                    "surface-container-low": "#f6f3f2",
+                    "surface": "#fcf9f8",
+                    "surface-bright": "#fcf9f8",
+                    "primary-fixed": "#d6e3ff",
+                    "on-tertiary-fixed": "#191c1d",
+                    "background": "#fcf9f8",
+                    "primary-fixed-dim": "#aec7f6",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#44474e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#785a1a",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e1e3e4",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1c1b1b",
+                    "inverse-primary": "#aec7f6",
+                    "tertiary-container": "#1f2223",
+                    "secondary-fixed-dim": "#e9c176",
+                    "tertiary": "#090b0c",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary": "#775a19",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-tertiary-container": "#87898a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "primary-container": "#002147",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f0eded",
+                    "outline": "#74777f",
+                    "surface-tint": "#465f88"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "caption": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(0, 10, 30, 0.9) 0%, rgba(0, 10, 30, 0.4) 100%);
+        }
+        .bento-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-surface border-b border-outline-variant shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-semibold text-primary">GlobalPath Consulting</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary border-b-2 border-secondary font-semibold pb-1 font-label-md text-label-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Destinations</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">About Us</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-secondary text-on-secondary px-6 py-2.5 rounded shadow-sm hover:opacity-90 active:scale-95 transition-all font-label-md text-label-md">
+                    Book a Consultation
+                </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, wide-angle shot of a diverse group of multi-ethnic students laughing and walking together across a prestigious ivy-league university campus during golden hour. The sunlight is soft and warm, highlighting the historic stone architecture and lush green lawns. The overall aesthetic is high-end, inspiring, and academic, using a professional color grade that emphasizes deep blues and rich golds." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAs74ASk7e4evhpAwRnUq-xo-tiYaHOU3q2YtCubpNhmauCqTi3z9WukLIt68SIm7MkXRi4plvKT51DsNrEs9iKvnWiOzDnp2D-Va_9yhBG-t60wwaUlDXzmfafeChbO9kKgpgKNm9hWjQvDduWqMSlOoQSwZxpHZv_aRz357TgtBTwpN0pcMeqNNN8qKT8axt0yNWJMWv2De_Ks8-AXJh6usyuTLqcdT2aWnO0ebZHML_hV9esDyjKbDh0SKE-eNSv6gmrINtOYUY')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full py-20">
+<div class="max-w-3xl">
+<h1 class="text-on-primary font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">
+                        Your Global Education Journey Starts Here
+                    </h1>
+<p class="text-on-primary-container font-body-lg text-body-lg mb-10 max-w-xl opacity-90">
+                        Expert guidance for university admissions, visas, and scholarships. Navigating the path to elite international education with confidence and prestige.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-label-md text-label-md hover:shadow-lg transition-all active:scale-95">
+                            Get Started
+                        </button>
+<button class="border border-on-primary text-on-primary px-8 py-4 rounded-lg font-label-md text-label-md hover:bg-on-primary/10 transition-all">
+                            View Services
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Partners (Trust Bar) -->
+<section class="py-12 bg-surface-container">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<p class="text-center font-label-md text-label-md text-outline mb-8 uppercase tracking-widest">Partnering with Elite Institutions Globally</p>
+<div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-60">
+<img class="h-10 grayscale hover:grayscale-0 transition-all duration-300" data-alt="A minimalist, professional monochrome logo of a prestigious heritage university with a traditional crest, rendered in subtle gray tones for a clean corporate UI look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDu4EO503aB_Xc2rujtsHsDbVwMUAXZaaS-b2u9ZHZ_HbjZ1C1n4MB-3F6bgUV-albEd8hOq28rX6hfgKHByD-GUULgHJOmt3cOZ5Jzij3eyfgEQu8mB-V5bypdru1vXj6Ub2JBpSK9JTQbSSJUfGmaGr3M4XTQJVCjmEA-PdLePZj9GcD_FIat-kL8zZFYTP8B1Q4iHaHIbXK6FG7XczkexmzZpP2NwC-HQuctcRfgN4fs8LYqBzDSUL5npBu-FiI3Xwt1a2iDsw"/>
+<img class="h-10 grayscale hover:grayscale-0 transition-all duration-300" data-alt="A clean, modern typographic logo for a world-renowned technological institute, styled in high-contrast black and white to fit a premium minimalist design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFdgFi0oKM5NBS1qDbStWUVuqcRqJNPeUf30inMIEqKcf6VlURi0dcPtHo4eTtnttkQ76oLkYD7HmtLPim678VhW0Si52FR6J1CoqUTiTX-35G6bwGXWaEL7Dhk8xAiXTMFlnznAUh0X-7ia2qgVDWwBYRdSPJ9RjrghgFGVyO3jq0LK-O4D8Zzze4fEt5583F0vcM7rv3kZB6fvlV0eQei4gnVTirrmoJL8p1mbsvgHdVT2erz5K_ZsW9LbqQsuCrn_zRda1gYwA"/>
+<img class="h-10 grayscale hover:grayscale-0 transition-all duration-300" data-alt="A sophisticated academic seal logo representing a top-tier business school, displayed in a grayscale format that turns to professional blue on hover." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVixmCi12NxYc2QmbeNEGthIEvyfRqLfnKF9VTLKwXqvNePBTZnBV-v58QP2Xhh7OS03roT3mmrPD3JzyHgzsP61-DfkQ3g6VBRoP7AIr3NvTUW_ewgl6VwawR6fbkqQo_tdQcvInKnfOr1TR14trSR2Cxc-rOt7xcCkqK14aLvqEGs2GiceQqGZbTjteLCE5w59X6hXXQm9Iv8_XTP1Tqr4fFfGP8DD6XDiulPytFL8s0N8RBCqxAjzLiF5PcZPaGxGeBbwiW_3w"/>
+<img class="h-10 grayscale hover:grayscale-0 transition-all duration-300" data-alt="An elegant, minimalist university logo featuring an abstract torch symbol, part of a row of elite education partners in a high-end consulting website." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5C9I0ADVpcLWOP0m-XQioRPhpJC3Br_gyOb9Vd8yZGdTbcMPcYw0GurIK090OYP3obkUufN1m1EIt7QiKs0upbIX724z4NoJd7fiedoDmpX7Gfv56XWNX3sYXMZ00emHgN91Ees8TuhhjH4GrGf0FTbx9EZuaoYD9gpscM7JhBdrz4mSlA70xlqy5DxHq5MHT-_Jk10cFTsd7Y8hsAJnvnDAgAFWTgeywbW2x_astaLWILnwu5arROapecikIpaOWgI7QZqOc7Bk"/>
+<img class="h-10 grayscale hover:grayscale-0 transition-all duration-300" data-alt="A prestigious university shield logo with classical Latin inscriptions, rendered in a soft gray that perfectly integrates with a modern white-space layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWG6CaBkCuGfDwMlvJZ0ZXdSbO5SeOf4QO4lnY77415a6EOXrZj9tzE5s5nBKXVWA9g-dzDybaBhPVsUvICcEda9WGbWxCCPQOHMLE-_Wt_HPma5qzy9wHoxeMv9dTzaXAQoxjjA_Rk3XftICOYPpTVT4wDHjdeaM5URL79sN1mRpPaYz1BBx078jq9eDfLjtf3G6g1Zy_bwU7roxjhSsacZMKpazfcgVjJ7QsPfzAlkZmakWYw7BL8kbfJVzMG3gOUs74r-Hl9g4"/>
+</div>
+</div>
+</section>
+<!-- Why Choose Us (Bento Grid) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Why Choose GlobalPath?</h2>
+<div class="w-20 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Large Feature -->
+<div class="md:col-span-2 bg-primary text-on-primary p-10 rounded-xl bento-card relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">school</span>
+<h3 class="font-headline-md text-headline-md mb-4">Unmatched Success Rate</h3>
+<p class="font-body-md text-body-md text-on-primary-container max-w-md opacity-80">
+                            98% of our students receive admissions to their top three choices. Our proprietary roadmap method combines academic excellence with character building.
+                        </p>
+</div>
+<div class="absolute bottom-0 right-0 w-64 h-64 bg-secondary/5 rounded-full -mb-20 -mr-20 transition-transform group-hover:scale-110"></div>
+</div>
+<!-- Small Feature 1 -->
+<div class="bg-surface-container-low border border-outline-variant p-10 rounded-xl bento-card">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">description</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-primary">Visa Experts</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Seamless visa processing with 100% compliance record for USA, UK, Canada, and Australia.
+                    </p>
+</div>
+<!-- Small Feature 2 -->
+<div class="bg-surface-container-low border border-outline-variant p-10 rounded-xl bento-card">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">payments</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-primary">Scholarship Aid</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Our students secured over $5M in institutional funding and private grants last year alone.
+                    </p>
+</div>
+<!-- Medium Feature -->
+<div class="md:col-span-2 bg-secondary-container p-10 rounded-xl bento-card flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<h3 class="font-headline-md text-headline-md mb-4 text-on-secondary-container">Personalized Mentorship</h3>
+<p class="font-body-md text-body-md text-on-secondary-container opacity-90">
+                            We don't just process applications. We pair every student with an alumni mentor from their dream university to guide their social and cultural transition.
+                        </p>
+</div>
+<div class="w-full md:w-48 h-48 rounded-lg overflow-hidden shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A close-up of a professional female academic mentor in a modern, sunlit office, smiling while looking at a laptop with a student. The lighting is soft and airy, creating a professional and trustworthy atmosphere. The style is modern corporate minimalist, emphasizing high-quality mentorship and educational excellence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAr2IYJtmzmI-R-3-aRHx7JKxd0cdsyG_srMVf4euaPCVQmIaWwtou6648twNEhRSvlnT6ZXx2YjxXRRcVJBOPeT50HHrXEAShKH5JCV4ki0mrpNkh7mwj1KX39_Rzcda5yzFlWz2uUv4T_nfGTXh_PPTGli7Hm-WDvxU5RK_XlcVQT3ACxIfpufDOyK5Ovci7hQ44KnYJUYNAGM42dU0h8MnOtiSKxy--zRHTXx0bPAGo9wSVA75IY-2NxuzW3bTQMa3oEMtNYwVs')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Student Success Stories (Slider/Testimonials) -->
+<section class="py-24 bg-primary overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-on-primary text-headline-lg mb-4">Student Success Stories</h2>
+<p class="font-body-lg text-on-primary-container">Real journeys from across the globe, leading to the world's most prestigious institutions.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-on-primary-container flex items-center justify-center text-on-primary hover:bg-on-primary-container/20 transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-on-primary-container flex items-center justify-center text-on-primary hover:bg-on-primary-container/20 transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-lowest p-10 rounded shadow-lg relative h-full flex flex-col">
+<div class="text-secondary opacity-20 text-6xl font-headline-md absolute top-4 right-8">"</div>
+<p class="font-headline-md text-primary italic mb-10 relative z-10">
+                            "GlobalPath transformed my chaotic application process into a clear, strategic roadmap. I'm now pursuing my Masters at Oxford, a dream I thought was out of reach."
+                        </p>
+<div class="mt-auto flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="A professional circular portrait of a young male student wearing a smart casual blazer, standing in front of a historic university building. He looks confident and successful. The image has a soft-focus background and uses a professional, warm color palette suitable for a high-end educational consultant's testimonial section." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDutQ_5n4yvi3j6hG50YUSml8QKQYBIrgyI7Fw62kWa7F0DePlnSrKqNkOijG105v0SUQfy7_MIKBu1pwlhnFwDXn4WEZVgKluYDcPQC0_IqmjgDwLLjxZuyrMw8aC51s9ZpvuzzheHG5cUhAiAiXkZhsgresgIkD-N3FEZXpbFFQHb-cDSQuOsmHrk4j5g3MUXU04o7cd3Tq6zmioeU0pNsctj0ZIWt379ihq9Ixa6Wrkr81amY3QSaFj_iQqBj9sHOKUEpqZnMn8"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-primary">James Aristha</p>
+<p class="font-caption text-caption text-on-surface-variant uppercase">Oxford University, 2024</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-lowest p-10 rounded shadow-lg relative h-full flex flex-col">
+<div class="text-secondary opacity-20 text-6xl font-headline-md absolute top-4 right-8">"</div>
+<p class="font-headline-md text-primary italic mb-10 relative z-10">
+                            "The scholarship guidance was a life-changer. They helped me secure a 75% tuition waiver that made my education at NYU financially possible for my family."
+                        </p>
+<div class="mt-auto flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="A portrait of a young female student with a bright, joyful expression, captured in an urban campus setting. She is holding books and looks empowered. The style is vibrant yet professional, emphasizing the personal success and relief associated with receiving a major scholarship through global consulting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5EEuDdNv53Pbnf1Y_XyVvHx4KLKZH2_sWV2mhnVeDE7h3d6ajTTPVCgSGNiExW52XjMqJ6QaJyCVVCu43T84-82IgR3H-VKqwq1KyjGBQi171Mn88pe8LODUcFYuyTLwwjiTQHu5QaEOuFgQoraZc5wwmnY3yP6n23hUit1xWLMgYgYtfVrV1AoXfRQ6qeVHbNGsRvPpoqCRlaW6T-IzYhCn1BxKVo6rk_MebagWUU4PSbKhug6R5WItqhnh_WoxvlL-0Lk6sF8M"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-primary">Elena Rodriguez</p>
+<p class="font-caption text-caption text-on-surface-variant uppercase">New York University, 2023</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-lowest p-10 rounded shadow-lg relative h-full flex flex-col">
+<div class="text-secondary opacity-20 text-6xl font-headline-md absolute top-4 right-8">"</div>
+<p class="font-headline-md text-primary italic mb-10 relative z-10">
+                            "Their visa team handled every detail perfectly. When my first interview was delayed, they stayed on the phone with me until midnight to reschedule and prep."
+                        </p>
+<div class="mt-auto flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-outline-variant shrink-0">
+<img class="w-full h-full object-cover" data-alt="A circular headshot of a confident young professional student from a diverse background, smiling warmly. The lighting is bright and modern, suggesting a successful outcome and personal support. The image fits a prestigious academic consulting aesthetic with a focus on human connection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGFsnEwqg0tEXkLork24Id-rO4iL6GNIzLGeqxFajrsSsspWh48g0w68bys6kZVv3gVNAYZ_M4uLJwH8ms5BEZ-Mqztzol1mpdoVDjSS68XlY2I5YTOvyP-6WOvY-bPh0Cl553jomMTuAVpKPlVeVY9SSJ9YhQqo__hIds7rYVJPWcBkIh7ZJtWRyWFS-5bgk9hGr32GuXZuh9reACtcev5pofXcyU-HkIM1LM0KX1cWqbfyZ-NYD31ohc1MQmYurAEDLCj081qFM"/>
+</div>
+<div>
+<p class="font-label-md text-label-md text-primary">Samir Khan</p>
+<p class="font-caption text-caption text-on-surface-variant uppercase">University of Melbourne, 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-24 bg-surface text-center px-margin-mobile">
+<div class="max-w-4xl mx-auto">
+<h2 class="font-display-lg-mobile md:font-headline-lg text-primary mb-8">Ready to define your future?</h2>
+<p class="font-body-lg text-on-surface-variant mb-12 max-w-2xl mx-auto">
+                    Take the first step toward your international education. Our experts are ready to guide you through every hurdle of the application process.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-lg font-label-md text-label-md hover:shadow-xl transition-all active:scale-95">
+                        Start Your Application
+                    </button>
+<button class="border border-outline text-primary px-10 py-5 rounded-lg font-label-md text-label-md hover:bg-primary/5 transition-all">
+                        Talk to an Expert
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative mt-20 bg-surface-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-primary mb-6">GlobalPath</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Empowering students with prestigious admissions and seamless global mobility since 2012.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-2">Services</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Admissions Guidance</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Visa Assistance</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Scholarships</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-2">Company</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">University Partners</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Student Visas</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">About Us</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-2">Support</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Contact Support</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors underline" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<p class="font-caption text-caption text-on-surface-variant text-center md:text-left">
+                © 2024 GlobalPath Consulting. Empowering international education journeys.
+            </p>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('h-16', 'bg-surface/95', 'backdrop-blur-md');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('h-16', 'bg-surface/95', 'backdrop-blur-md');
+                header.classList.add('h-20');
+            }
+        });
+
+        // Testimonial slider dummy logic
+        let currentSlide = 0;
+        const totalSlides = 3;
+        const nextBtn = document.querySelector('button .material-symbols-outlined:contains("arrow_forward")');
+        // Functional logic would go here to transform the grid or swap classes
+    </script>
+</body></html>
